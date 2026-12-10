@@ -1,5 +1,8 @@
 # AudioCam.py
 
+<img width="612" height="141" alt="image" src="https://github.com/user-attachments/assets/72b415cd-3b61-42fe-91d0-81c0108cbb2a" />
+
+
 Read-only Windows 10/11 auditor for **microphones**, **cameras**, and the **apps and sites that were allowed to use them**. Version 1.2.0.
 
 AudioCam answers three questions about one machine:
